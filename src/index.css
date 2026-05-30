@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, Arial, sans-serif;
+  background: #020617;
+}
+
+.input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid rgb(255 255 255 / 0.12);
+  background: #0f172a;
+  padding: 12px 14px;
+  color: white;
+  outline: none;
+}
+
+.input:focus {
+  border-color: #34d399;
+}
+
+.btn {
+  border-radius: 12px;
+  background: #34d399;
+  padding: 12px 16px;
+  font-weight: 700;
+  color: #020617;
+}
+
+.btn-secondary {
+  border-radius: 12px;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  background: rgb(255 255 255 / 0.06);
+  padding: 12px 16px;
+  font-weight: 700;
+  color: white;
+}
+
+.panel {
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: rgb(255 255 255 / 0.045);
+  border-radius: 18px;
+  padding: 22px;
+}
+
+.hero-panel {
+  border: 1px solid rgb(255 255 255 / 0.1);
+  background: linear-gradient(135deg, rgb(16 185 129 / 0.16), rgb(14 165 233 / 0.1));
+  border-radius: 22px;
+  padding: 28px;
+  display: grid;
+  gap: 24px;
+}
+
+@media (min-width: 900px) {
+  .hero-panel {
+    grid-template-columns: 1.4fr 0.6fr;
+    align-items: center;
+  }
+}
+
+.eyebrow {
+  color: #6ee7b7;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.metric-tile {
+  border-radius: 18px;
+  background: rgb(2 6 23 / 0.7);
+  padding: 24px;
+}
