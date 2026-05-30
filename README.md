@@ -6,7 +6,6 @@ A full-stack MERN smart expense tracker that helps users manage income, expenses
 
 Smart Expense Tracker Web App is a personal finance management application built for tracking daily income and expenses. Users can register, login, add transactions, create category-wise budgets, view analytics, import bank-style CSV files, and scan receipts using OCR.
 
-This project is designed as a portfolio-ready full-stack development project for students and aspiring MERN stack developers.
 
 ## Features
 
