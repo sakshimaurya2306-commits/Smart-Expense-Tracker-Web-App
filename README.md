@@ -194,9 +194,12 @@ Stores category-wise monthly budgets.
 
 ![Dashboard](docs/screenshots/dashboard.jpeg)
 
+
 ![Models](docs/screenshots/Graph-models.jpeg)
 
+
 ![Transaction](docs/screenshots/transaction-page.jpeg)
+
 
 ![Receipt OCR](docs/screenshots/ocr_import.jpeg)
 
@@ -275,4 +278,4 @@ This project is useful for:
 - Small businesses tracking simple cashflow
 
 ## Author
-Sakshi
+Sakshi Ramakabal Maurya B.Tech in Information Technology at K.j. Somaiya institute of technology
